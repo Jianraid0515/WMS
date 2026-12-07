@@ -6,7 +6,7 @@
     "Web 升級為統一「系統與稽核日誌中心」，支援日期、類型、等級、來源設備/主機篩選與 CSV 匯出"
   ],
   "windows": {
-    "url": "https://github.com/jianraid0515/WMS/releases/download/v2611.1.01/WMS_Server_V2611.1.01.zip",
+    "url": "https://github.com/Jianraid0515/WMS/releases/download/V2611.01.01/WMS_Server_V2611.1.01.zip",
     "sha256": "c20e22e95c71cfc03d98ed00b432d392734daa60ed9ed8df8439877002c7db4e"
   }
 }
