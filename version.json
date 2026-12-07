@@ -1,12 +1,12 @@
 {
-  "latest_version": "2608.2.08",
-  "release_date": "2026-08-16",
-  "windows": {
-    "url": "https://github.com/Jianraid0515/WMS/releases/download/V2608.2.08/WMS_Server_V2608.2.08.zip",
-    "sha256": ""
-  },
+  "latest_version": "2611.1.01",
   "changelog": [
-    "新增更新完成後的暫存解壓目錄自動清理機制",
-    "僅保留最新版本之下載壓縮檔與更新日誌"
-  ]
+    "整合系統運行與操作稽核日誌至 SQLite (LOGS/wms_logs.db)，大幅減少磁碟占用",
+    "取消日常文字檔紀錄，新增 60 天自動清理與空間回收機制",
+    "Web 升級為統一「系統與稽核日誌中心」，支援日期、類型、等級、來源設備/主機篩選與 CSV 匯出"
+  ],
+  "windows": {
+    "url": "https://github.com/jianraid0515/WMS/releases/download/v2611.1.01/WMS_Server_V2611.1.01.zip",
+    "sha256": "c20e22e95c71cfc03d98ed00b432d392734daa60ed9ed8df8439877002c7db4e"
+  }
 }
